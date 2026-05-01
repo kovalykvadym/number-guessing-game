@@ -42,7 +42,7 @@ const MSG_DIFFICULTY_CONFIRMED = (level) =>
 	`Great! You have selected the ${level} difficulty level.`;
 const MSG_CHANCES = (chances) =>
 	`You have ${chances} chances to guess the correct number.`;
-const MSG_GAME_START = "Let's start the game!";
+const MSG_GAME_START = "Let's start the game!\n";
 
 const PROMPT_USER_GUESS = "Enter your guess: ";
 const HINT_LESS = (num) => `Incorrect! The number is less than ${num}.`;
