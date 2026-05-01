@@ -9,6 +9,10 @@ class GameState {
 		return this.number;
 	}
 
+	getAttempts() {
+		return this.attempts;
+	}
+
 	decreaseAttempts() {
 		this.attempts -= 1;
 	}
