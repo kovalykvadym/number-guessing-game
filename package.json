@@ -1,0 +1,22 @@
+{
+  "name": "number-guessing-game",
+  "version": "1.0.0",
+  "description": "CLI number guessing game built with Node.js",
+  "main": "src/index.js",
+  "bin": {
+    "guess-number": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "cli",
+    "game",
+    "nodejs",
+    "learning-project"
+  ],
+  "author": "Vadym Kovalyk",
+  "license": "MIT",
+  "type": "commonjs"
+}
