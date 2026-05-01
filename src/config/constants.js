@@ -27,7 +27,7 @@ const MAX_NUMBER = 100;
 
 const MSG_WELCOME = "Welcome to the Number Guessing Game!";
 const MSG_GUESS_RANGE = (min, max) =>
-	`I'm thinking of a number between ${min} and ${max}.`;
+	`I'm thinking of a number between ${min} and ${max}.\n`;
 const MSG_DIFFICULTY_MENU =
 	`Please select the difficulty level:\n` +
 	Array.from(difficulty.values())
