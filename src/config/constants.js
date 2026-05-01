@@ -26,13 +26,23 @@ const MIN_NUMBER = 1;
 const MAX_NUMBER = 100;
 
 const MSG_WELCOME = "Welcome to the Number Guessing Game!";
-const MSG_DIFFICULTY_MENU = "Please select the difficulty level.";
+const MSG_GUESS_RANGE = (min, max) =>
+	`I'm thinking of a number between ${min} and ${max}.\n`;
+const MSG_DIFFICULTY_MENU =
+	`Please select the difficulty level:\n` +
+	Array.from(difficulty.values())
+		.map(
+			(elem, index) =>
+				`${index + 1}. ${elem.nameLevel} (${elem.attempts} chances)`,
+		)
+		.join("\n") +
+	"\n";
 const PROMPT_DIFFICULTY_CHOICE = "Enter your choice: ";
 const MSG_DIFFICULTY_CONFIRMED = (level) =>
 	`Great! You have selected the ${level} difficulty level.`;
-const MSG_GAME_START = "Let's start the game!";
-const MSG_GUESS_RANGE = (min, max) =>
-	`I'm thinking of a number between ${min} and ${max}`;
+const MSG_CHANCES = (chances) =>
+	`You have ${chances} chances to guess the correct number.`;
+const MSG_GAME_START = "Let's start the game!\n";
 
 const PROMPT_USER_GUESS = "Enter your guess: ";
 const HINT_LESS = (num) => `Incorrect! The number is less than ${num}.`;
@@ -58,11 +68,12 @@ module.exports = {
 	MIN_NUMBER,
 	MAX_NUMBER,
 	MSG_WELCOME,
+	MSG_GUESS_RANGE,
 	MSG_DIFFICULTY_MENU,
 	PROMPT_DIFFICULTY_CHOICE,
 	MSG_DIFFICULTY_CONFIRMED,
+	MSG_CHANCES,
 	MSG_GAME_START,
-	MSG_GUESS_RANGE,
 	PROMPT_USER_GUESS,
 	HINT_LESS,
 	HINT_GREATER,
