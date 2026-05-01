@@ -1,3 +1,5 @@
+#!/usr/bin/env node
+
 const createInput = require("./io/input");
 const { log, clear } = require("./io/output");
 const constants = require("./config/constants");
