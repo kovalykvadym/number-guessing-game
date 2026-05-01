@@ -1,17 +1,26 @@
-const difficulty = {
-	1: {
-		attempts: 10,
-		nameLevel: "Easy",
-	},
-	2: {
-		attempts: 5,
-		nameLevel: "Medium",
-	},
-	3: {
-		attempts: 3,
-		nameLevel: "Hard",
-	},
-};
+const difficulty = new Map([
+	[
+		"1",
+		{
+			attempts: 10,
+			nameLevel: "Easy",
+		},
+	],
+	[
+		"2",
+		{
+			attempts: 5,
+			nameLevel: "Medium",
+		},
+	],
+	[
+		"3",
+		{
+			attempts: 3,
+			nameLevel: "Hard",
+		},
+	],
+]);
 
 const MIN_NUMBER = 1;
 const MAX_NUMBER = 100;
