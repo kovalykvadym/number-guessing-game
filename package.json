@@ -18,5 +18,8 @@
   ],
   "author": "Vadym Kovalyk",
   "license": "MIT",
-  "type": "commonjs"
+  "type": "commonjs",
+  "devDependencies": {
+    "@biomejs/biome": "2.4.13"
+  }
 }
